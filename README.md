@@ -138,7 +138,7 @@ after testing to avoid unexpected charges.
 
 ## 🙏 Special Thanks
 
-Special thanks to **@iam-veeramalla** for foundational Terraform learning resources and guidance that inspired this implementation.
+Special thanks to **iam-veeramalla** for foundational Terraform learning resources and guidance that inspired this implementation.
 
 This repository represents my hands-on implementation and structured adaptation for real-world practice.
 
